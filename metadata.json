@@ -1,0 +1,8 @@
+{
+  "name": "EcoTrack - Smart Waste Pickup System",
+  "description": "A production-ready municipal waste management platform. Features include smart waste classification using Gemini, real-time request tracking, an advanced admin dashboard with analytics, and an interactive map interface for location pinning.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
